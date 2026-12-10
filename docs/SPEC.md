@@ -88,9 +88,11 @@ Abrir materia → (primera vez) cargar PDFs → diagnóstico de 3 a 5 preguntas
 |---|---|---|
 | App | **SwiftUI**, iPad primero, también iPhone | PencilKit y VisionKit nativos; la escritura a mano es el núcleo. |
 | Datos locales | SwiftData | Perfil, sesiones e imágenes offline. |
-| Backend | Cloudflare Worker + D1 + R2 | Guarda la API key fuera del dispositivo; sincroniza el perfil; R2 para PDFs e imágenes. |
-| Modelo | Claude (visión) vía Messages API | Lee la escritura a mano y la matemática; prompt de tutor + herramientas. |
-| Material | PDFs → texto por página → índice por tema en D1 | Recuperar ejercicios y notación de la cátedra. |
+| Backend + BD | **Laravel for Go** (SQLite; Postgres si hace falta) | Un único binario de Go, igual que Toro, Liquida y Bulto: ORM, migraciones, autenticación y API REST (`/api/*`). Guarda la API key fuera del dispositivo, sincroniza el perfil y almacena hojas y PDFs. |
+| Trabajo asíncrono | Colas de Laravel for Go | Ingesta de PDFs (texto u OCR por página) sin bloquear la sesión. |
+| Deploy (planificado) | Kamal en un VPS | Roles web y worker, SQLite en un volumen persistente (como Bulto). |
+| Modelo | Claude (visión) vía Messages API, llamado desde el backend | Lee la escritura a mano y la matemática; prompt de tutor + herramientas. Las herramientas se ejecutan en Laravel for Go contra la BD. |
+| Material | PDFs → texto por página → índice por tema en SQLite (FTS5) | Recuperar ejercicios y notación de la cátedra. |
 
 **Herramientas que el modelo llama** (tool use), para que el estado no viva en el texto:
 
