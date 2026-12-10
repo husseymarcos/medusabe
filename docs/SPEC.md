@@ -1,4 +1,4 @@
-# Lumi 🪼: SPEC
+# Medusabe 🪼: SPEC
 
 > Un tutor socrático para estudiar materias técnicas: te pregunta en vez de responderte, corrige tu hoja escrita a mano y recuerda en qué estás flojo.
 
@@ -127,11 +127,9 @@ Message(id, session_id, role, content, sheet_id?)
 4. ¿Qué tan estricto es "Decime directo"? ¿Lo limitamos para que no se convierta en atajo?
 5. ¿Nota estimada en modo examen? Requiere grilla por ejercicio; ¿la sacamos de los finales con resolución?
 
-## 11. Marca (pendiente)
+## 11. Marca
 
-"Lumi" es el **nombre provisorio** del repo. Nombre e ícono siguen abiertos; ver el issue de marca.
-
-- Personalidad: **curiosa y paciente**.
-- Molde de nombre de las otras apps del autor (Liquida, Bulto, Toro): una palabra corta en castellano rioplatense, con doble sentido.
-- Exploración hasta ahora: `brand/variants/*/board.png` (7 rondas). Ninguna convenció todavía.
-- Dirección pedida: minimalista, como las grillas de referencia (forma abstracta, ojos chicos que miran de costado, un fondo plano saturado, nada alrededor).
+- **Nombre: Medusabe.** Medusa + "me lo sabe". Molde de las otras apps del autor (Liquida, Bulto, Toro): una palabra en castellano rioplatense, con doble sentido. Dominios libres al 09/12/2026: medusabe.app, medusabe.com y medusabe.com.ar (falta confirmar precio y App Store).
+- **Ícono:** `brand/icon-master.png`, una medusa azul con ojos de píldora nadando hacia el sol en agua tropical transparente. Exportes en `brand/export/`.
+- **Paleta del ícono:** #034ABA (azul medusa), #0675D3, #0199BF (agua), #0CB5CF y #0FC3D5 (turquesa), #58C4CE.
+- **Personalidad:** curiosa y paciente.

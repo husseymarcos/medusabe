@@ -1,7 +1,44 @@
-# Lumi 🪼 (nombre provisorio)
+<p align="center">
+  <img src="brand/icon-master.png" alt="Ícono de la app Medusabe: medusa azul nadando hacia el sol en agua tropical" width="160" />
+</p>
 
-Tutor socrático para estudiar materias técnicas: te pregunta en vez de responderte, corrige tu hoja escrita a mano y recuerda en qué estás flojo.
+<h1 align="center">Medusabe</h1>
 
-- Especificación: [docs/SPEC.md](docs/SPEC.md)
-- Trabajo pendiente: GitHub Issues (etiquetas `mvp`, `post-mvp`, `marca`, `spec`)
-- Exploración de marca: `brand/variants/*/board.png`
+<p align="center">
+  <strong>Tutor socrático para preparar finales de materias técnicas: te pregunta en vez de responderte, corrige tu hoja escrita a mano y recuerda en qué estás flojo.</strong><br/>
+  SwiftUI (iPad primero) · PencilKit + VisionKit · Cloudflare Workers + D1 + R2 · Claude con visión y tool use
+</p>
+
+---
+
+## ¿Por qué Medusabe?
+
+Estudiar para un final con un chat de IA funciona, pero tiene fricción: sacás una foto de la hoja, la pasás por AirDrop y la arrastrás al chat **en cada respuesta**. Las fórmulas llegan como texto plano. Perdés la consigna entre mensajes. Y al día siguiente tenés que pegar un bloque de "save state" para que el tutor se acuerde de vos. Los chats genéricos, además, te dan la respuesta: leés la solución, la entendés, y en el examen no se te ocurre.
+
+**Medusabe** es un tutor que pregunta hasta que *te lo sabés*:
+- **La hoja es la interfaz**: escribís con Apple Pencil en el iPad, o escaneás la hoja con el iPhone, y la mandás sin salir de la app.
+- **Una pregunta por vez**: diagnóstico antes de enseñar, ejercicios nuevos con la misma estructura que tu error, y la prueba de "¿qué haría el solver si…?" para encontrar fallas en tu modelo.
+- **Consigna y glosario siempre a la vista**: el enunciado queda fijo arriba, junto con lo que significa cada variable ("I₂ⱼ = el depósito 2 abastece al cliente j"). La matemática se ve renderizada, no en texto plano.
+- **Vos manejás el ritmo**: `No sé` · `Pista` · `Decime directo` · `Más rápido` · `Más difícil`.
+- **Mapa de habilidades que se gana**: niveles 0–5 por subtema que solo suben con evidencia, más una lista de tus errores típicos ("copia mal la columna de datos"). Todo persiste solo: abrís la app y seguís donde quedaste.
+- **Habla como tu cátedra**: subís los PDFs de la materia (guías, diapositivas, finales) y el tutor usa su notación y te propone sus ejercicios, citando de dónde salen.
+
+## Stack
+
+| Capa | Tecnología | Rol |
+|---|---|---|
+| **App** | **SwiftUI** (iPad primero, también iPhone) | Sesión de estudio, lienzo con PencilKit, escáner con VisionKit, mapa de habilidades |
+| **Datos locales** | SwiftData | Perfil, sesiones y hojas disponibles sin conexión |
+| **Backend** | Cloudflare Workers + D1 + R2 | API key fuera del dispositivo, sincronización del perfil, PDFs e imágenes |
+| **Tutor** | Claude (visión) vía Messages API | Lee la escritura a mano; el estado vive en herramientas (`update_skill`, `log_mistake`, `set_exercise`, `search_material`), no en el texto del chat |
+
+## Documentación
+
+- [`docs/SPEC.md`](docs/SPEC.md): problema, principios, alcance del MVP, flujo principal, arquitectura, modelo de datos, hoja de ruta y preguntas abiertas.
+- [`brand/icon-master.png`](brand/icon-master.png): ícono elegido (1024 px). Exportado para iOS, macOS y web en [`brand/export/`](brand/export/).
+- [`brand/variants/`](brand/variants/): las rondas de exploración del ícono.
+- **GitHub Issues**: el MVP desglosado (etiqueta `mvp`), la hoja de ruta posterior (`post-mvp`), la marca (`marca`) y las decisiones abiertas (`pregunta`).
+
+## Estado
+
+Especificación y marca listas; todavía no hay código.
