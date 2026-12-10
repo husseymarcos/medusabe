@@ -1,0 +1,6 @@
+.DS_Store
+# Third-party style references: local only, never published
+brand/refs/
+# Full-size generated variants stay local; only the comparison boards are committed
+brand/variants/**/*.png
+!brand/variants/**/board.png
