@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Tutor socrático para preparar finales de materias técnicas: te pregunta en vez de responderte, corrige tu hoja escrita a mano y recuerda en qué estás flojo.</strong><br/>
-  SwiftUI (iPad primero) · PencilKit + VisionKit · Cloudflare Workers + D1 + R2 · Claude con visión y tool use
+  SwiftUI (iPad primero) · PencilKit + VisionKit · Laravel for Go (SQLite) · Claude con visión y tool use
 </p>
 
 ---
@@ -29,8 +29,9 @@ Estudiar para un final con un chat de IA funciona, pero tiene fricción: sacás 
 |---|---|---|
 | **App** | **SwiftUI** (iPad primero, también iPhone) | Sesión de estudio, lienzo con PencilKit, escáner con VisionKit, mapa de habilidades |
 | **Datos locales** | SwiftData | Perfil, sesiones y hojas disponibles sin conexión |
-| **Backend** | Cloudflare Workers + D1 + R2 | API key fuera del dispositivo, sincronización del perfil, PDFs e imágenes |
-| **Tutor** | Claude (visión) vía Messages API | Lee la escritura a mano; el estado vive en herramientas (`update_skill`, `log_mistake`, `set_exercise`, `search_material`), no en el texto del chat |
+| **Backend + BD** | [Laravel for Go](https://laravel.com/blog/introducing-laravel-for-go) (SQLite) | Un único binario de Go: ORM, migraciones, autenticación, API REST (`/api/*`) para la app, sincronización del perfil y almacenamiento de hojas y PDFs |
+| **Trabajo asíncrono** | Colas de Laravel for Go | Ingesta de PDFs de la cátedra (texto u OCR por página, índice por tema) |
+| **Tutor** | Claude (visión) vía Messages API, llamado desde el backend | Lee la escritura a mano; el estado vive en herramientas (`update_skill`, `log_mistake`, `set_exercise`, `search_material`), no en el texto del chat |
 
 ## Documentación
 
