@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/icon-master.png" alt="Ícono de la app Medusabe: medusa azul nadando hacia el sol en agua tropical" width="160" />
+  <img src="brand/icon-rounded.png" alt="Ícono de la app Medusabe: medusa azul nadando hacia el sol en agua tropical" width="160" />
 </p>
 
 <h1 align="center">Medusabe</h1>
@@ -35,7 +35,7 @@ Estudiar para un final con un chat de IA funciona, pero tiene fricción: sacás 
 ## Documentación
 
 - [`docs/SPEC.md`](docs/SPEC.md): problema, principios, alcance del MVP, flujo principal, arquitectura, modelo de datos, hoja de ruta y preguntas abiertas.
-- [`brand/icon-master.png`](brand/icon-master.png): ícono elegido (1024 px). Exportado para iOS, macOS y web en [`brand/export/`](brand/export/).
+- [`brand/icon-master.png`](brand/icon-master.png): ícono elegido (1024 px, a sangre para iOS). Versión con bordes redondeados para mostrar: [`brand/icon-rounded.png`](brand/icon-rounded.png). Exportado para iOS, macOS y web en [`brand/export/`](brand/export/).
 - [`brand/variants/`](brand/variants/): las rondas de exploración del ícono.
 - **GitHub Issues**: el MVP desglosado (etiqueta `mvp`), la hoja de ruta posterior (`post-mvp`), la marca (`marca`) y las decisiones abiertas (`pregunta`).
 
