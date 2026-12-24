@@ -1,0 +1,60 @@
+[
+ {
+  "prompt": "Evolve the referenced smiling gradient jellyfish: keep its minimal dome, soft stubby tentacles, single white curved smile and no eyes. CHANGE: the gradient body (cobalt to turquoise to warm yellow) now sits on a flat deep midnight navy #0A1140 background so it glows with strong contrast, no shadow, body larger. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v1.png",
+  "refs": [
+   "brand/variants/r8/v7.png"
+  ]
+ },
+ {
+  "prompt": "Evolve the referenced smiling gradient jellyfish: keep its minimal dome, soft stubby tentacles, single white curved smile and no eyes. CHANGE: the jellyfish is oversized and rises from the bottom edge, tilted slightly, cropped by the left and bottom edges with only the tips of two tentacles visible on the right, on a flat sunny yellow #FFD21F background; body gradient runs from deep cobalt at the top to bright turquoise at the hem. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v2.png",
+  "refs": [
+   "brand/variants/r8/v7.png"
+  ]
+ },
+ {
+  "prompt": "Evolve the referenced smiling gradient jellyfish: keep its minimal dome, soft stubby tentacles, single white curved smile and no eyes. CHANGE: asymmetric and more ownable: dome tilted 12 degrees as if drifting, scalloped hem, three tentacles of different lengths swaying to one side, the smile off-centre toward the right, gradient from hot coral through pink to soft peach, on a flat cobalt blue #1740FF background, no shadow. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v3.png",
+  "refs": [
+   "brand/variants/r8/v7.png"
+  ]
+ },
+ {
+  "prompt": "Evolve the referenced black silhouette jellyfish: keep the flat pure black shape, the tilt and the two white eyes glancing up to the right. CHANGE: far fewer and thicker parts: a wide clean mushroom-like dome with a scalloped hem and only three very thick gently waving tentacles that flow parallel in one direction out of the lower-left corner. Same acid lime #B8FF2E background. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v4.png",
+  "refs": [
+   "brand/variants/r8/v5.png"
+  ]
+ },
+ {
+  "prompt": "Evolve the referenced black silhouette jellyfish: keep the flat pure black shape, the tilt and the two white eyes glancing up to the right. CHANGE: upright and hugely cropped: the dome rises from the bottom right corner filling two thirds of the icon, scalloped hem and two thick tentacles curling at the left, small half-moon white eyes, on a flat warm orange #FF7A1A background. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v5.png",
+  "refs": [
+   "brand/variants/r8/v5.png"
+  ]
+ },
+ {
+  "prompt": "Evolve the referenced black silhouette jellyfish: keep the flat pure black shape, the tilt and the two white eyes glancing up to the right. CHANGE: swimming diagonally up to the right, whole body visible and compact, aerodynamic bell, three thick tentacles trailing behind like a comet, small white eyes, body in deep navy-black #0B1030 on a flat bright turquoise #19D3DA background. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v6.png",
+  "refs": [
+   "brand/variants/r8/v5.png"
+  ]
+ },
+ {
+  "prompt": "Merge the two referenced icons into one: the flat pure black tilted jellyfish silhouette of the first, but with the single white curved smile of the second instead of eyes, wide dome with scalloped hem, three thick short wavy tentacles trailing to the lower left. Flat acid lime #B8FF2E background. No eyes, no gradient. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v7.png",
+  "refs": [
+   "brand/variants/r8/v5.png",
+   "brand/variants/r8/v7.png"
+  ]
+ },
+ {
+  "prompt": "Merge the two referenced icons into one: the tilted dynamic silhouette and the two white eyes glancing up to the right of the first, with the smooth vertical cobalt to turquoise to yellow gradient body of the second, three thick wavy tentacles trailing out of the lower-left corner, on a flat near-black #0B0B12 background. iOS app icon, full-bleed square artwork, background fills the canvas edge to edge, no rounded corners, no frame, no border, no mockup, exactly one icon. One bold shape instantly recognisable as a jellyfish (never a spider, octopus or ghost), very few elements, crisp silhouette readable at 29 px. No bubbles, water, sun or scenery. No text, no letters.",
+  "out": "brand/variants/r9/v8.png",
+  "refs": [
+   "brand/variants/r8/v5.png",
+   "brand/variants/r8/v7.png"
+  ]
+ }
+]
