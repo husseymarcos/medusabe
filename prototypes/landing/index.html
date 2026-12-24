@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es-AR" data-page="landing">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Medusabe · prototipos de landing</title>
+<meta name="claude:search" content="Prototipo de Medusabe, un tutor socrático para finales técnicos. Muestra tres direcciones de diseño, Inmersión, La hoja y La pregunta, que se cambian con un selector flotante o las teclas 1, 2 y 3. Incluye landing page y sistema de diseño.">
+<link rel="icon" href="assets/icono.png">
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="inmersion.css">
+<link rel="stylesheet" href="hoja.css">
+<link rel="stylesheet" href="pregunta.css">
+<link rel="stylesheet" href="picker.css">
+</head>
+<body>
+<div id="stage"></div>
+<nav class="proto-picker" aria-label="Prototype variants">
+  <span class="proto-picker-highlight" aria-hidden="true"></span>
+  <button class="proto-picker-item" data-active aria-current="true">Inmersión</button>
+  <button class="proto-picker-item">La hoja</button>
+  <button class="proto-picker-item">La pregunta</button>
+  <span class="proto-picker-divider" aria-hidden="true"></span>
+  <button class="proto-picker-item proto-picker-replay" aria-label="Replay animation (R)">↻</button>
+</nav>
+<script src="common.js"></script>
+<script src="inmersion.js"></script>
+<script src="hoja.js"></script>
+<script src="pregunta.js"></script>
+<script src="harness.js"></script>
+</body>
+</html>

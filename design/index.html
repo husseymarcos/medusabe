@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medusabe UI</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="componentes.css">
+<link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+<div class="catalogo carpeta">
+  <header class="tapa">
+    <div class="marca"><span data-logo></span><div><h1>Medusabe UI</h1><p>Cada componente sobre la carpeta (izquierda) y sobre la hoja (derecha).</p></div></div>
+    <div class="selector" role="group" aria-label="Tema" data-temas><button type="button" data-tema="claro">Claro</button><button type="button" data-tema="oscuro">Oscuro</button></div>
+  </header>
+  <nav class="indice" aria-label="Grupos"></nav>
+  <main></main>
+</div>
+<dialog class="dialogo" id="salir" aria-labelledby="salir-t"><h3 id="salir-t">¿Cerrás sin mandar la hoja?</h3><p>Lo que escribiste queda guardado para la próxima.</p><div class="pie"><button type="button" class="btn" data-cierra>Seguir escribiendo</button><button type="button" class="btn sec" data-cierra>Cerrar sesión</button></div></dialog>
+<script src="tokens.js"></script>
+<script src="componentes.js"></script>
+<script src="pagina.js"></script>
+</body>
+</html>

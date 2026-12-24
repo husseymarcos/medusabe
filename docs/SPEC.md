@@ -132,6 +132,6 @@ Message(id, session_id, role, content, sheet_id?)
 ## 11. Marca
 
 - **Nombre: Medusabe.** Medusa + "me lo sabe". Molde de las otras apps del autor (Liquida, Bulto, Toro): una palabra en castellano rioplatense, con doble sentido. Dominios libres al 09/12/2026: medusabe.app, medusabe.com y medusabe.com.ar (falta confirmar precio y App Store).
-- **Ícono:** `brand/icon-master.png`, una medusa azul con ojos de píldora nadando hacia el sol en agua tropical transparente. Exportes en `brand/export/`.
-- **Paleta del ícono:** #034ABA (azul medusa), #0675D3, #0199BF (agua), #0CB5CF y #0FC3D5 (turquesa), #58C4CE.
+- **Ícono:** `brand/icon-master.png`, una medusa coral, inclinada y sonriente, sobre azul. Originales en `brand/logo*.svg` y exportes en `brand/export/`. Detalle en [`BRAND.md`](BRAND.md).
+- **Paleta del ícono:** #0A33FF (azul), #0A1140 (noche), #FF5436 (coral), #FF2ACB (magenta), #FCCB9B (durazno).
 - **Personalidad:** curiosa y paciente.

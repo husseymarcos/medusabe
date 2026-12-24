@@ -1,0 +1,43 @@
+@font-face { font-family: Gabarito; src: url(assets/gabarito.woff2); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Schibsted; src: url(assets/schibsted.woff2); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Kalam; src: url(assets/kalam.woff2); font-display: swap; }
+@font-face { font-family: Bagel; src: url(assets/bagel.woff2); font-display: swap; }
+@font-face { font-family: Onest; src: url(assets/onest.woff2); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Stix; src: url(assets/stix.woff2); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Stix; src: url(assets/stix-italic.woff2); font-weight: 400 700; font-style: italic; font-display: swap; }
+
+:root { --out: cubic-bezier(.23, 1, .32, 1); --inout: cubic-bezier(.77, 0, .175, 1); }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; -webkit-font-smoothing: antialiased; }
+#stage { min-height: 100svh; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+canvas, svg, img { display: block; }
+
+/* Matemática y letra manuscrita: iguales en las tres direcciones */
+.mt { font-family: Stix, serif; font-style: normal; white-space: nowrap; font-size: 1.06em; }
+.mt i { font-style: italic; }
+.mt sub, .hand sub { font-size: .66em; line-height: 0; vertical-align: -.28em; }
+.mt .sum { display: inline-grid; justify-items: center; vertical-align: middle; line-height: 1; margin: 0 .15em; }
+.mt .sum b { font-size: 1.5em; font-weight: 400; line-height: .9; }
+.mt .sum small { font-size: .6em; font-style: italic; }
+.hand { font-family: Kalam, cursive; white-space: nowrap; }
+
+[data-respuesta] > * { animation: aparece 220ms var(--out); }
+@keyframes aparece { from { opacity: 0; transform: translateY(6px); } }
+
+/* Aparición al scrollear. Sin JS o con movimiento reducido, todo se ve. */
+.rv { opacity: 0; transform: translateY(18px); transition: opacity 280ms var(--out), transform 280ms var(--out); }
+.rv.on { opacity: 1; transform: none; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
+  .rv { transform: none; }
+}
