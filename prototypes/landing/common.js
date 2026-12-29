@@ -26,7 +26,7 @@ M.glosario = [[M.m('I2'), 'el depósito 2 está abierto'], [M.m('I2j'), `el dep�
 
 M.botones = () => `<div class="ritmo" role="group" aria-label="Ritmo">${M.ritmos.map(([k, t]) => `<button type="button" data-ritmo="${k}">${t}</button>`).join('')}</div>`;
 M.barras = (l = M.habilidades) => `<ul class="barras">${l.map(([n, v]) => `<li style="--n:${v}"><span>${n}</span><span class="pips" role="img" aria-label="Nivel ${v} de 5">${[1, 2, 3, 4, 5].map((k) => `<i ${k <= v ? 'class="on"' : ''} style="--k:${k}"></i>`).join('')}</span><b aria-hidden="true">${v}</b></li>`).join('')}</ul>`;
-M.form = (cta = 'Avisame') => `<form class="espera" data-espera novalidate><label for="mail">Tu mail</label><div><input id="mail" type="email" name="mail" autocomplete="email" placeholder="vos@universidad.edu.ar" required><button>${cta}</button></div><p role="status"></p></form>`;
+M.form = (cta = 'Avisame') => `<form class="espera" data-espera novalidate><label for="mail">Tu mail</label><div><input id="mail" type="email" name="mail" autocomplete="email" placeholder="vos@universidad.edu.ar" required aria-describedby="mail-msg"><button>${cta}</button></div><p role="status" id="mail-msg"></p></form>`;
 
 // Medusa plana en SVG, para las direcciones 2 y 3
 M.medusa = (cls = '') => `<svg class="medusa ${cls}" viewBox="0 0 400 350" aria-hidden="true">
